@@ -2,6 +2,8 @@
 
 A one-piece, four-colour Christmas tree for an AMS or other multi-material printer. The ornaments and the star print in place, so there's nothing to glue, hang or press in. It prints with no supports.
 
+**Download the ready-to-print project on [MakerWorld](https://makerworld.com/en/models/3734316-print-in-place-ams-christmas-tree-4-colours).**
+
 ![The tree from two sides, with a key to the four filament slots](images/preview.png)
 
 | Slot | Colour (as designed) | Part |
