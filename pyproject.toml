@@ -5,12 +5,14 @@
 name = "storie-ams-christmas-tree"
 version = "0"
 requires-python = ">=3.12"
+# The direct dependencies, at least the versions requirements.txt had: uv.lock pins them and what they need,
+# and the weekly lock refresh moves them all (Steven, 2026-12-06: "Loosen to >= (Recommended)").
 dependencies = [
-    "manifold3d==3.5.5",
-    "matplotlib==3.11.2",
-    "numpy==2.5.5",
-    "pillow==13.0.0",
-    "trimesh==5.2.2",
+    "manifold3d>=3.5.5",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "pillow>=13.0.0",
+    "trimesh>=5.2.2",
 ]
 
 [tool.uv]
