@@ -1,0 +1,19 @@
+# storie-ams-christmas-tree's Python dependencies (Steven, 2026-12-05: "Per-project, weekly locks (Recommended)"). uv.lock
+# pins them; requirements.txt is exported from it for the README's `pip install -r requirements.txt`, and
+# home-network-docs' weekly lock refresh moves both by merge request. Add one with `uv add <package>`.
+[project]
+name = "storie-ams-christmas-tree"
+version = "0"
+requires-python = ">=3.12"
+dependencies = [
+    "manifold3d==3.5.5",
+    "matplotlib==3.11.2",
+    "numpy==2.5.5",
+    "pillow==13.0.0",
+    "trimesh==5.2.2",
+]
+
+[tool.uv]
+package = false
+# A release is taken once it is 3 days old: a bad or hijacked upload is usually pulled within that.
+exclude-newer = "3 days"
