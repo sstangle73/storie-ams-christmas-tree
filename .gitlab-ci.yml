@@ -1,0 +1,6 @@
+# CI for storie-ams-christmas-tree: the shared secret scan of each MR's new commits and of pushes to main
+# (sstangle73/ci-templates, gitleaks.yml; Steven, 2026-12-14: "All active GitLab repos").
+include:
+  - project: sstangle73/ci-templates
+    ref: main
+    file: gitleaks.yml
