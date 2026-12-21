@@ -62,8 +62,7 @@ OpenSCAD can't save the 0.28 mm layers in the colour bands; set those in the sli
 This is the original generator; the OpenSCAD file is a port of it and gives the same parts to within 0.01 cm³. It writes a ready-to-print Bambu project 3MF, including the variable layer heights and the print settings in `reference_project_settings.config`.
 
 ```
-python -m venv .venv
-.venv\Scripts\pip install -r requirements.txt
+uv sync --locked
 .venv\Scripts\python make_tree.py
 ```
 
